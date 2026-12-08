@@ -1,0 +1,80 @@
+SAGRA_CastroVerde:
+  seq_len:
+  - 7
+  - 30
+  pred_len: 3
+  shift: 3
+  crossval: true
+  train_years: 5
+  alignment_seq_len: 30
+  zscore_threshold: 3.0
+SAGRA_Estremoz:
+  seq_len:
+  - 7
+  - 30
+  pred_len: 3
+  shift: 3
+  crossval: true
+  train_years: 5
+  alignment_seq_len: 30
+  zscore_threshold: 3.0
+SAGRA_HerdadeLameiroes:
+  seq_len:
+  - 7
+  - 30
+  pred_len: 3
+  shift: 3
+  crossval: true
+  train_years: 5
+  alignment_seq_len: 30
+  zscore_threshold: 3.0
+SAGRA_HerdadeOuteiro:
+  seq_len:
+  - 7
+  - 30
+  pred_len: 3
+  shift: 3
+  crossval: true
+  train_years: 5
+  alignment_seq_len: 30
+  zscore_threshold: 3.0
+SAGRA_QuintaSaude:
+  seq_len:
+  - 7
+  - 30
+  pred_len: 3
+  shift: 3
+  crossval: true
+  train_years: 5
+  alignment_seq_len: 30
+  zscore_threshold: 3.0
+SAGRA_Serpa:
+  seq_len:
+  - 7
+  - 30
+  pred_len: 3
+  shift: 3
+  crossval: true
+  train_years: 5
+  alignment_seq_len: 30
+  zscore_threshold: 3.0
+SAGRA_VianaAlentejo:
+  seq_len:
+  - 7
+  - 30
+  pred_len: 3
+  shift: 3
+  crossval: true
+  train_years: 5
+  alignment_seq_len: 30
+  zscore_threshold: 3.0
+SAGRA_Vidigueira:
+  seq_len:
+  - 7
+  - 30
+  pred_len: 3
+  shift: 3
+  crossval: true
+  train_years: 5
+  alignment_seq_len: 30
+  zscore_threshold: 3.0

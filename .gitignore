@@ -1,0 +1,30 @@
+# Experiment-only distribution: deny by default, then include runtime inputs.
+# Excludes paper/, results/, logs/, figures/, notebooks, local environments,
+# editor/agent settings and internal Markdown documents.
+data/
+tests/
+paper/
+venv/
+notebookvenv/
+.matplotlib/
+.vscode/
+figures/
+logs/
+results/
+
+# Generated/temporary files, including inside included directories.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+.DS_Store
